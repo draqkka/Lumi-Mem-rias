@@ -1,0 +1,56 @@
+:root{--creme:#FBF6EC;--lilas:#E7DCF6;--lilas2:#B79DDF;--roxo:#3E2468;--roxo2:#6B4A9E;--chama:#F2B84B;--tinta:#2B1B47}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font:16px/1.65 Poppins,Arial,sans-serif;background:var(--creme);color:var(--tinta)}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;color:var(--roxo)}
+a{color:var(--roxo2)}
+:focus-visible{outline:3px solid var(--chama);outline-offset:2px}
+.topo{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:18px 7%}
+.marca{font:1.35rem "Young Serif",Georgia,serif;color:var(--roxo);text-decoration:none}
+.topo nav{display:flex;gap:22px;flex-wrap:wrap}
+.topo nav a{text-decoration:none;font-weight:600;font-size:.95rem}
+.secao{width:min(1000px,90%);margin:0 auto;padding:56px 0}
+.secao>h2{font-size:2rem;margin-bottom:10px}
+.intro{max-width:60ch;margin-bottom:28px}
+.capa{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;width:min(1000px,90%);margin:0 auto;padding:40px 0 20px}
+.capa h1{font-size:clamp(2.2rem,5vw,3.4rem)}
+.capa p{margin:18px 0 28px;max-width:46ch;font-size:1.1rem}
+.botoes{display:flex;gap:14px;flex-wrap:wrap}
+.botao{display:inline-block;border:2px solid var(--roxo);padding:14px 26px;border-radius:12px;background:var(--roxo);color:#fff;font:600 1rem Poppins,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:.25s}
+.botao:hover{background:var(--roxo2);border-color:var(--roxo2);transform:translateY(-2px)}
+.botao.sec{background:transparent;color:var(--roxo)}
+.botao.sec:hover{background:var(--roxo);color:#fff}
+.palco{background:var(--lilas);border-radius:50% 50% 24px 24px;aspect-ratio:1/1.05;display:grid;place-items:end center;padding-bottom:12%}
+.vela{position:relative;width:34%;height:46%;background:linear-gradient(90deg,#efe3cf,#fffaf0 45%,#e9dcc6);border-radius:12px 12px 8px 8px;box-shadow:0 18px 30px rgba(62,36,104,.25)}
+.vela::before{content:"";position:absolute;left:50%;top:-16px;width:3px;height:16px;background:var(--tinta);transform:translateX(-50%)}
+.chama{position:absolute;left:50%;top:-58px;width:22px;height:44px;margin-left:-11px;background:radial-gradient(ellipse at 50% 70%,#fff6d6,var(--chama) 55%,#e8863a);border-radius:50% 50% 50% 50%/65% 65% 35% 35%;transform-origin:50% 100%;animation:tremer 2.4s ease-in-out infinite}
+@keyframes tremer{0%,100%{transform:rotate(-2deg) scaleY(1)}50%{transform:rotate(3deg) scaleY(1.08)}}
+.historia{background:var(--lilas);border-radius:24px;padding:36px}
+.historia blockquote{margin-top:18px;font:1.25rem/1.4 "Young Serif",Georgia,serif;color:var(--roxo)}
+.frags{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.frag{background:#fff;border-radius:18px;padding:24px;border-top:8px solid var(--cor);display:flex;flex-direction:column;gap:8px}
+.frag h3{font-size:1.3rem}
+.frag a{margin-top:auto;font-weight:600}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;list-style:none;counter-reset:p}
+.passos li{counter-increment:p;background:#fff;border-radius:18px;padding:24px}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--chama);color:var(--tinta);font-weight:700;margin-bottom:12px}
+.passos strong{display:block;color:var(--roxo);margin-bottom:4px}
+.rodape{text-align:center;padding:36px 5%;color:var(--roxo2);font-size:.9rem}
+.pagina-form{width:min(640px,92%);margin:10px auto 50px}
+.formulario,.pedidos{background:#fff;border-radius:22px;padding:34px;box-shadow:0 12px 36px rgba(62,36,104,.1);margin-top:22px}
+.formulario h1{font-size:2rem}
+.formulario>p{margin:8px 0 8px}
+label{display:block;font-weight:600;margin:18px 0 7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d8cde8;border-radius:10px;font:inherit;background:#fff}
+textarea{height:96px;resize:vertical}
+fieldset{border:0;margin-top:18px}
+legend{font-weight:600;margin-bottom:8px}
+.opcao{display:flex;gap:10px;align-items:center;font-weight:400;margin:8px 0}
+.opcao input{width:auto}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.formulario .botao{width:100%;margin-top:26px}
+.aviso{margin-top:16px;padding:14px;border-radius:10px;background:var(--lilas);color:var(--roxo)}
+.pedido{border-left:5px solid var(--lilas2);background:var(--creme);border-radius:10px;padding:16px;margin-top:14px}
+.pedido p{color:#5b4a78;font-size:.95rem}
+.oculto{display:none}
+@media(max-width:700px){.capa{grid-template-columns:1fr}.palco{max-width:340px;margin:0 auto}.dupla{grid-template-columns:1fr}.formulario,.pedidos{padding:24px}}
+@media(prefers-reduced-motion:reduce){.chama{animation:none}.botao{transition:none}}
