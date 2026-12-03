@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Pedidos – Admin Lumi Memórias</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="login" class="login">
+  <form id="formLogin">
+    <h1>Admin Lumi Memórias</h1>
+    <p>Entre com a senha de administrador.</p>
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" required>
+    <button class="b" type="submit">Entrar</button>
+    <p id="erroLogin" class="erro oculto" role="alert">Senha incorreta.</p>
+  </form>
+</div>
+
+<div id="painel" class="oculto">
+  <header class="topo">
+    <h1>Pedidos · Lumi Memórias</h1>
+    <div><span id="modo"></span> <button class="b sec" id="btnAtualizar">Atualizar</button> <button class="b sec" id="btnSair">Sair</button></div>
+  </header>
+  <main>
+    <section class="resumo" id="resumo"></section>
+    <section class="filtros">
+      <select id="fStatus" aria-label="Filtrar por status"></select>
+      <select id="fTipo" aria-label="Filtrar por tipo">
+        <option value="">Todos os tipos</option><option value="estoque">Fragrância em estoque</option><option value="personalizada">Sob encomenda</option>
+      </select>
+      <input id="busca" placeholder="Buscar por nome ou cheiro" aria-label="Buscar">
+    </section>
+    <section id="lista"></section>
+  </main>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>

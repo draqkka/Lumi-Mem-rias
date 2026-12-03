@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encomendar – Lumi Memórias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html">Lumi Memórias</a>
+  <nav><a href="index.html#fragrancias">Fragrâncias</a><a href="index.html#sob-encomenda">Sob encomenda</a></nav>
+</header>
+
+<main class="pagina-form">
+  <section class="formulario">
+    <h1>Encomende sua vela</h1>
+    <p>Escolha uma das nossas fragrâncias em estoque ou conte o cheiro que você quer reviver.</p>
+    <form id="formPedido">
+      <fieldset>
+        <legend>O que você quer?</legend>
+        <label class="opcao"><input type="radio" name="tipo" value="estoque" checked> Uma das 5 fragrâncias em estoque</label>
+        <label class="opcao"><input type="radio" name="tipo" value="personalizada"> Um cheiro só meu (sob encomenda)</label>
+      </fieldset>
+
+      <div id="campoFrag">
+        <label for="fragrancia">Fragrância</label>
+        <select id="fragrancia">
+          <option>Doce Infância</option><option>Chuva de Lembranças</option><option>Abraço de Casa</option><option>Verão Inesquecível</option><option>Minha Paz</option>
+        </select>
+      </div>
+
+      <div id="campoCheiro" class="oculto">
+        <label for="cheiro">Que cheiro é esse?</label>
+        <input id="cheiro" placeholder="Ex.: café passado na casa da minha avó">
+        <label for="lembranca">Qual a lembrança por trás dele?</label>
+        <textarea id="lembranca" placeholder="Conte onde você estava, com quem e o que sentia."></textarea>
+      </div>
+
+      <p id="preco" class="aviso" role="status"></p>
+
+      <div class="dupla">
+        <div><label for="qtd">Quantidade</label><input id="qtd" type="number" min="1" value="1" required></div>
+        <div><label for="prazo">Data de entrega</label><input id="prazo" type="date" required></div>
+      </div>
+
+      <label for="nome">Seu nome</label>
+      <input id="nome" placeholder="Digite seu nome completo" required>
+      <label for="contato">WhatsApp ou e-mail</label>
+      <input id="contato" placeholder="Como podemos falar com você?" required>
+      <label for="cartao">Mensagem para o cartão (opcional)</label>
+      <textarea id="cartao" placeholder="Se for presente, escreva o recado."></textarea>
+
+      <button class="botao" type="submit">Enviar encomenda</button>
+      <p id="aviso" class="aviso oculto" role="status"></p>
+    </form>
+  </section>
+
+  <section class="pedidos">
+    <h2>Minhas encomendas</h2>
+    <div id="listaPedidos"><p>Você ainda não fez nenhuma encomenda neste aparelho.</p></div>
+  </section>
+</main>
+
+<footer class="rodape">Lumi Memórias · velas que guardam lembranças</footer>
+<script src="script.js"></script>
+</body>
+</html>
