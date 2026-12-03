@@ -5,7 +5,7 @@
 const SCRIPT_URL = "";
 // Número do WhatsApp da loja com DDI e DDD, só números (ex.: 5511999999999).
 // Se preencher, o pedido também abre uma mensagem pronta no WhatsApp.
-const WHATSAPP = "";
+const WHATSAPP = "5511989047453";
 // Preço de cada vela das fragrâncias em estoque (sub-encomendas têm valor a combinar).
 const PRECO = 202.06;
 
