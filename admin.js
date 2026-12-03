@@ -3,6 +3,8 @@
 // =====================================
 // Mesma URL do Apps Script usada no site dos clientes. Vazio = modo demonstração.
 const SCRIPT_URL = "";
+// Senha de acesso ao painel (conferida aqui mesmo, sem servidor).
+const SENHA_ADMIN = "13072008";
 const PRAZO_ESTOQUE = 2;         // dias para separar e enviar uma vela do estoque
 const PRAZO_PERSONALIZADA = 10;  // dias para criar e produzir uma vela sob encomenda
 const STATUS = ["Novo", "A combinar", "Em produção", "Pronto", "Entregue", "Cancelado"];
@@ -134,8 +136,8 @@ $("btnAtualizar").addEventListener("click", carregar);
 $("btnSair").addEventListener("click", () => { senha = ""; $("senha").value = ""; mostrar(false); });
 $("formLogin").addEventListener("submit", async e => {
     e.preventDefault();
-    senha = $("senha").value;
-    const ok = await carregar();
+    senha = $("senha").value.trim();
+    const ok = senha === SENHA_ADMIN && await carregar();
     $("erroLogin").classList.toggle("oculto", ok);
     if (ok) mostrar(true);
 });
